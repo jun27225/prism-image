@@ -80,3 +80,11 @@ py -3.13 -m pytest tests -v        # 54 tests + 1 screenshot test (set PRISM_VIS
 * The lab code uses pure-Python pixel loops. PRISM computes the **same formulas** with NumPy
   slicing so big images stay interactive; tests compare both on random images.
 * Lab 06 was not in the supplied material. Floyd–Steinberg is not in any lab (standard algorithm used).
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Weighted blend](docs/screenshots/01-histogram_weighted_blend.webp) | ![Erosion (binary)](docs/screenshots/02-morphology_erosion.webp) |
+| ![Complement](docs/screenshots/03-point_complement.webp) | ![Subtraction](docs/screenshots/04-point_subtraction.webp) |
+| ![Opening](docs/screenshots/05-morphology_opening.webp) | ![Floyd–Steinberg](docs/screenshots/06-segmentation_floyd_steinberg.webp) |
